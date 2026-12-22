@@ -9,3 +9,9 @@ Thank you for taking the time to review our project and code, we have had lots o
 
 From,
 Team Hot Pink
+
+Technologies and Tools used:
+Languages: Python 3.13.14
+Libraries: Pillow (PIL) for image processing - this what used to make the tutorials showing up possible
+AI model/ tool: Google Gemini was used to help support writing the code which searched through the dataset, and then makes the right file display for the user.
+Development tools: Thonny IDE
