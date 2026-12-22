@@ -1,0 +1,9 @@
+horror: scary, monster, horror, creepy, spooky, suspense, halloween, spooky, death, graveyard
+fantasy: fantasy, hero, heroine, dragon, quest, adventure, elves, elf, magic, majick
+comedy: funny, joke, light hearted, comedy, jokes, humor, banter
+romance: romance, crush, first crush, date, first date, sweetheart 
+sci-fi: sci-fi, alien, ai, aliens, space, spaceship, spaceships, timeline, paradox
+dystopian: apocalypse, post-apocalyptic, sci-fi, cyberpunk, dystopian, dystopia
+paranormal: paranormal, ghost, ghost hunt, haunted, haunted house, horror, scary, spooky, death, graveyard, haunting, haunt
+adventure: fantasy, quest, journey, thriller, high stakes, fantasy, survival, adventure, adventurer
+historical: history, historical, time travel, time traveler, period drama, back tin time, back, time
